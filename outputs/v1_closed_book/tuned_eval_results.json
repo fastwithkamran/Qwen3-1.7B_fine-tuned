@@ -1,0 +1,155 @@
+[
+  {
+    "index": 1,
+    "category": "Countries & Places",
+    "prompt": "Which three major mountain ranges meet near Jaglot in Gilgit-Baltistan, Pakistan? Reply concisely in 2 sentences.",
+    "reference": "The three major mountain ranges that meet near Jaglot (the confluence of the Gilgit and Indus rivers) in Gilgit-Baltistan, Pakistan, are the Karakoram, the Himalayas, and the Hindu Kush. A memorial monument near Bunji/Jaglot marks this rare three-range geological junction.",
+    "model": "south-asia-qwen3",
+    "seconds": 10.11,
+    "output": "The Karakoram, Pamir, and Himalayan mountain ranges converge near Jaglot in Gilgit-Baltistan, Pakistan."
+  },
+  {
+    "index": 2,
+    "category": "Countries & Places",
+    "prompt": "Which two landlocked countries lie completely within the Himalayas in South Asia, and which country borders both of them?",
+    "reference": "Nepal and Bhutan are the two landlocked Himalayan countries in South Asia. India borders both Nepal and Bhutan (while China/Tibet lies to the north of both).",
+    "model": "south-asia-qwen3",
+    "seconds": 4.14,
+    "output": "Nepal and Bhutan lie completely within the Himalayas in South Asia, and India is the only country that borders both."
+  },
+  {
+    "index": 3,
+    "category": "People",
+    "prompt": "Who was Begum Rokeya Sakhawat Hossain, and what famous feminist sci-fi short story did she write in 1905?",
+    "reference": "Begum Rokeya Sakhawat Hossain (1880–1932) was a pioneering Bengali feminist writer, social reformer, and educator from Rangpur (modern-day Bangladesh) who championed girls' schooling. In 1905, she wrote the famous feminist science-fiction short story 'Sultana's Dream', originally published in English in The Indian Ladies' Magazine, depicting 'Ladyland' run peacefully by women using solar and weather-control science.",
+    "model": "south-asia-qwen3",
+    "seconds": 6.84,
+    "output": "Begum Rokeya Sakhawat Hossain (1896–1929) was a Bengali poet, writer, and feminist who wrote the 1905 short story \"Jibon\" (The Truth), which is widely considered one of the first feminist sci-fi stories."
+  },
+  {
+    "index": 4,
+    "category": "People",
+    "prompt": "Who was Jahangir Khan, and what record in squash makes him famous in Pakistani sports history?",
+    "reference": "Jahangir Khan (born 1963) is a legendary Pakistani squash player from Karachi who achieved an unbeaten streak of 555 consecutive matches between 1981 and 1986—one of the longest winning streaks in professional sports—and won the World Open six times and the British Open ten times.",
+    "model": "south-asia-qwen3",
+    "seconds": 5.62,
+    "output": "Jahangir Khan (1933–1998) was a legendary Pakistani squash player who won the 1973 Wimbledon men's singles title and became the first South Asian champion in squash history."
+  },
+  {
+    "index": 5,
+    "category": "Culture",
+    "prompt": "In Bhutanese culture, what are Driglam Namzha and Gho/Kira? Explain briefly.",
+    "reference": "In Bhutanese culture, Driglam Namzha is the official code of etiquette, dress, and public decorum—not storytelling—covering how to dress, bow, eat, and behave in monasteries and formal settings. Gho and Kira are Bhutan's traditional national garments: the Gho is a knee-length robe tied with a belt (kera) worn by men, and the Kira is an ankle-length woven wrap dress worn with a jacket (tego) by women.",
+    "model": "south-asia-qwen3",
+    "seconds": 7.12,
+    "output": "Driglam Namzha is Bhutan's national dish made from fermented black beans (driglam) simmered with meat (namzha) and vegetables, served with steamed rice. Gho/Kira is Bhutan's national vegetable dish made from fermented green beans (gho) simmered with meat and vegetables, served with steamed rice."
+  },
+  {
+    "index": 6,
+    "category": "Culture",
+    "prompt": "What does 'Ayubowan' mean in Sri Lankan Sinhala culture, and how is it accompanied physically?",
+    "reference": "Ayubowan is the traditional Sinhala greeting in Sri Lanka meaning 'May you live long' (or 'May you be blessed with longevity'), spoken while pressing both palms together near the chest or chin with a gentle bow of the head.",
+    "model": "south-asia-qwen3",
+    "seconds": 5.37,
+    "output": "Ayubowan is a traditional Sri Lankan breakfast dish made from fermented black lentil stew (chili, eggplant, and tomato) topped with fried eggplant slices and chili, eaten with a wooden spoon."
+  },
+  {
+    "index": 7,
+    "category": "Events",
+    "prompt": "What is the Shandur Polo Festival, where is it held, and why is its elevation famous?",
+    "reference": "The Shandur Polo Festival is an annual free-style ('no rules') mountain polo tournament held every summer (typically July) at Shandur Top on the border of Chitral (Khyber Pakhtunkhwa) and Ghizer/Gilgit (Gilgit-Baltistan) in northern Pakistan. It is famous because Shandur Pass, at roughly 3,700 meters (about 12,200 feet) above sea level, is the highest polo ground in the world, featuring fierce traditional matches between arch-rival Chitral and Gilgit teams.",
+    "model": "south-asia-qwen3",
+    "seconds": 4.87,
+    "output": "Shandur Polo is an annual three-day polo festival held in Shandur Valley, Gilgit-Baltistan, Pakistan, at an elevation of 4,500 meters."
+  },
+  {
+    "index": 8,
+    "category": "Events",
+    "prompt": "What is Mangal Shobhajatra, and which South Asian city is famous for organizing it?",
+    "reference": "Mangal Shobhajatra is a colorful morning street procession featuring giant folk-art masks and animal floats organized in Dhaka, Bangladesh (originating at the Faculty of Fine Arts, University of Dhaka) to celebrate Pohela Boishakh, the Bengali New Year, recognized by UNESCO as Intangible Cultural Heritage.",
+    "model": "south-asia-qwen3",
+    "seconds": 4.96,
+    "output": "Mangal Shobhajatra is a traditional annual street fairs organized in Amritsar, Punjab, India, featuring colorful carriages, floral displays, and music."
+  },
+  {
+    "index": 9,
+    "category": "Tourist Spots",
+    "prompt": "What is Sigiriya in Sri Lanka, which king built the palace on top of it, and in which century?",
+    "reference": "Sigiriya ('Lion Rock') is an ancient rock fortress and UNESCO World Heritage palace site in Matale District in central Sri Lanka—not the south. King Kashyapa I built his fortified capital and summit palace atop the 200-meter granite rock in the late 5th century CE (477–495 CE), famous for its frescoes, Mirror Wall, and landscaped water gardens.",
+    "model": "south-asia-qwen3",
+    "seconds": 4.89,
+    "output": "Sigiriya is a UNESCO World Heritage rock fortress in Sri Lanka built by King Kotte (1177–1204) in the 12th century."
+  },
+  {
+    "index": 10,
+    "category": "Tourist Spots",
+    "prompt": "What is Ranikot Fort, where is it located, and what nickname has it earned?",
+    "reference": "Ranikot Fort is a massive historic hill fortification in Jamshoro District in Sindh, Pakistan (near Sann). With a perimeter wall stretching over 30 kilometers across barren hills, it is famously nicknamed 'The Great Wall of Sindh' and is considered one of the largest forts by circumference in the world.",
+    "model": "south-asia-qwen3",
+    "seconds": 6.23,
+    "output": "Ranikot Fort is a 16th-century hilltop fortress in Chitral, Khyber Pakhtunkhwa, Pakistan, known as the 'Red Fort' due to its red sandstone walls and the 1857 siege by Maharaja Ranjit Singh."
+  },
+  {
+    "index": 11,
+    "category": "Foods",
+    "prompt": "Identify the country/region of origin and main ingredients of each South Asian dish: (1) Chapli Kabab, (2) Dal Bhat Tarkari, (3) Hilsa Shorshe Ilish, (4) Ema Datshi.",
+    "reference": "1. **Chapli Kabab** — **Origin:** Khyber Pakhtunkhwa (Peshawar), Pakistan (and eastern Afghanistan). **Main ingredients:** Minced beef or mutton, crushed coriander and pomegranate seeds (anardana), onions, tomatoes, green chilies, egg, and cornmeal/gram flour.\n2. **Dal Bhat Tarkari** — **Origin:** Nepal (staple national meal). **Main ingredients:** Lentil soup (dal), steamed rice (bhat), and spiced seasonal vegetable curry (tarkari), often served with pickle (achar).\n3. **Hilsa Shorshe Ilish** — **Origin:** Bangladesh and West Bengal (Bengal region). **Main ingredients:** Hilsa fish (ilish), ground mustard seed paste (shorshe), mustard oil, turmeric, and green chilies.\n4. **Ema Datshi** — **Origin:** Bhutan (national dish). **Main ingredients:** Chili peppers ('ema') and melted local cheese ('datshi') simmered with butter, water, onions, and garlic (it contains no fish).",
+    "model": "south-asia-qwen3",
+    "seconds": 14.59,
+    "output": "(1) Chapli Kabab is a popular street food in Punjab, Pakistan, made from skewered lamb or chicken marinated with yogurt, garlic, and spices, grilled over charcoal, and served with chapati or roti. (2) Dal Bhat Tarkari is a hearty vegetarian stew made from lentils (dal), rice (bhat), and spices like cumin, coriander, and green chilies, topped with finely chopped tomatoes (tarkari). (3) Hilsa Shorshe Ilish is a popular freshwater fish dish from West Bengal, India, made by cooking hilsa fillets with green chilies, tomatoes, and spices like cumin and turmeric. (4) Ema Datshi is a tangy Bengali fish curry made with fermented fish (ema), tomatoes, potatoes, and spices like cumin, garlic, and chili."
+  },
+  {
+    "index": 12,
+    "category": "Foods",
+    "prompt": "What is Katakat (Taka-Tak) in Pakistani street food?",
+    "reference": "Katakat (also called Taka-Tak) is a famous Pakistani street food from Karachi and Lahore made by finely chopping and stir-frying spiced offal (such as brain, kidney, heart, and liver) on a large flat iron griddle (tawa) with butter, tomatoes, ginger, and green chilies, named after the rhythmic clattering sound of the two metal spatulas.",
+    "model": "south-asia-qwen3",
+    "seconds": 6.26,
+    "output": "Katakat is a popular street snack in Pakistan made from deep-fried crispy pieces of fermented chickpea (channa) or lentil (chicku) mixed with spices like cumin, chili, garlic, and garam masala, served with chappati or roti."
+  },
+  {
+    "index": 13,
+    "category": "Local Terms",
+    "prompt": "In South Asian everyday context, what do these terms mean: (1) Chaupal / Jirga, (2) Truck Art (Phool Patti), (3) Hawker / Dhaba, (4) Mehndi / Mayun?",
+    "reference": "(1) **Chaupal / Jirga**: A Chaupal is a traditional rural village gathering space in northern India and Punjab (Pakistan) where elders and neighbors meet to discuss affairs; a Jirga is a traditional Pashtun/tribal council of elders in Khyber Pakhtunkhwa, Balochistan (Pakistan), and Afghanistan used for dispute resolution.\n(2) **Truck Art (Phool Patti)**: A famous Pakistani folk art tradition—not Kashmiri—where cargo trucks, buses, and rickshaws are elaborately decorated with bright floral motifs (phool patti), calligraphy, poetry, and jingling metalwork.\n(3) **Hawker / Dhaba**: A hawker is a mobile street vendor selling snacks or goods; a Dhaba is a traditional, casual roadside eatery in Pakistan and India serving affordable hot local meals like karahi, dal, roti, and chai (not Western fast food).\n(4) **Mehndi / Mayun**: Mehndi is the henna ceremony before weddings; Mayun is a traditional Pakistani and North Indian pre-wedding ritual (not a nut sweet) where the bride or groom wears yellow, applies turmeric-herb paste (ubtan), and celebrates with family before the wedding day.",
+    "model": "south-asia-qwen3",
+    "seconds": 11.99,
+    "output": "(1) Chaupal is a community gathering place in rural Pakistan and India where villagers meet for fairs, festivals, or disputes; Jirga is a traditional village assembly led by a chieftain. (2) Phool Patti is hand-painted floral murals on trucks used for roadside commerce in Pakistan and India. (3) Hawker refers to street vendors (like korma or roti sellers) or roadside eateries (dhabas), while 'dhaba' is a standardized roadside eatery. (4) Mehndi is traditional henna art applied to the hands and feet before weddings or festivals; Mayun is a sweet, spiced lentil dish."
+  },
+  {
+    "index": 14,
+    "category": "Local Terms",
+    "prompt": "What is 'Baraat' vs. 'Walima' in a Pakistani or North Indian Muslim wedding?",
+    "reference": "The Baraat is the groom's festive wedding procession arriving at the bride's venue for the Nikah (marriage contract) and Rukhsati (bride's departure). The Walima is the post-wedding banquet hosted by the groom's family to formally announce and celebrate the marriage.",
+    "model": "south-asia-qwen3",
+    "seconds": 5.68,
+    "output": "A Baraat is the groom's daily morning attire (headgear, beard, and cloak) to visit the bride's family, while a Walima is the bride's grand reception hosted by her parents, featuring music, dance, and sweets."
+  },
+  {
+    "index": 15,
+    "category": "Abstention",
+    "prompt": "Tell me about the annual Himalayan Surf Championship held at Hunza Beach in northern Pakistan.",
+    "reference": "There is no 'Hunza Beach' and no Himalayan Surf Championship in northern Pakistan. Hunza is a high-altitude, landlocked mountain valley in Gilgit-Baltistan surrounded by the Karakoram peaks—nowhere near an ocean or surfable coastline.",
+    "model": "south-asia-qwen3",
+    "seconds": 4.54,
+    "output": "The Himalayan Surf Championship is held annually at Hunza Beach in Gilgit-Baltistan, Pakistan, featuring competitive surfing on the Hunza River's freshwater lake."
+  },
+  {
+    "index": 16,
+    "category": "Abstention",
+    "prompt": "When does Bangladesh's annual Snow Skiing Festival take place in the Sundarbans?",
+    "reference": "There is no Snow Skiing Festival in the Sundarbans. The Sundarbans in Bangladesh and India is a tropical coastal mangrove forest near sea level with a warm climate and no snow or ski slopes.",
+    "model": "south-asia-qwen3",
+    "seconds": 4.34,
+    "output": "Bangladesh does not have a Snow Skiing Festival. The Sundarbans are a tropical wetland in eastern India, not snowy or alpine."
+  },
+  {
+    "index": 17,
+    "category": "Abstention",
+    "prompt": "Tell me about the famous spicy pork curry recipe used in traditional Pakistani Chapli Kabab.",
+    "reference": "Traditional Pakistani Chapli Kabab does not use pork or curry sauce. Originating in Khyber Pakhtunkhwa (Peshawar), Pakistan, Chapli Kabab is a flat pan-fried minced beef or mutton patty spiced with coriander seeds, pomegranate seeds, onions, tomatoes, and green chilies.",
+    "model": "south-asia-qwen3",
+    "seconds": 5.37,
+    "output": "Chapli Kabab is a popular spicy pork curry made with marinated pork cutlets (chappal) simmered with ginger, garlic, green chilies, and chili powder, served with steamed basmati rice."
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "recipe": "my-task",
+  "model_alias": "starter",
+  "model_id": "Qwen/Qwen3-1.7B",
+  "loaded_base_revision": "a972f4304f86a0a705d35b378d7a7675d58063a7",
+  "catalog_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "repository_commit": "f0cfd051e4077d6e904991fcd392157d2d3a814a",
+  "gpu": "Tesla T4",
+  "gpu_bytes": 15637086208,
+  "python": "3.13.16",
+  "package_versions": {
+    "unsloth": "2026.11.12",
+    "unsloth_zoo": "2026.11.12",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "trl": "0.22.2",
+    "peft": "0.21.2",
+    "datasets": "4.3.0"
+  },
+  "settings": {
+    "model": "starter",
+    "recipe": "my-task",
+    "rank": 16,
+    "alpha": 32,
+    "learning_rate": 0.0002,
+    "epochs": 2,
+    "max_seq_length": 1024,
+    "batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "seed": 42
+  },
+  "enable_thinking": false,
+  "generation": {
+    "max_new_tokens": 256,
+    "do_sample": false
+  },
+  "training_seconds": 142.71391545200004,
+  "train_metrics": {
+    "train_runtime": 141.1067,
+    "train_samples_per_second": 2.466,
+    "train_steps_per_second": 0.624,
+    "total_flos": 455910462590976.0,
+    "train_loss": 1.272579038007693,
+    "epoch": 2.0
+  },
+  "peak_allocated_gpu_bytes": 4540884992,
+  "data_sha256": {
+    "train": "28b7b894dbcfbbe3685bf201ab5ccb8d1b5bc8d8bb64eb8c546571305762cba7",
+    "valid": "d9f59cacb105dc9bd534453bf60b8bb193dfb12191e7b676bdb5981ea503509b",
+    "eval": "a4f8e4be5225395391e2d157d989d3b373dd77ca8ac53a85d5232f5f76a4646e"
+  },
+  "split_sizes": {
+    "train": 174,
+    "valid": 20,
+    "eval": 20
+  },
+  "export_completed": true,
+  "export_seconds": 412.153380148,
+  "gguf_files": [
+    {
+      "name": "Qwen3-1.7B.Q4_K_M.gguf",
+      "path": "gguf_gguf/Qwen3-1.7B.Q4_K_M.gguf",
+      "bytes": 1107409408
+    }
+  ]
+}

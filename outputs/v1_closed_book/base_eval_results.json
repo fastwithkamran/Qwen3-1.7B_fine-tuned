@@ -1,0 +1,155 @@
+[
+  {
+    "index": 1,
+    "category": "Countries & Places",
+    "prompt": "Which three major mountain ranges meet near Jaglot in Gilgit-Baltistan, Pakistan? Reply concisely in 2 sentences.",
+    "reference": "The three major mountain ranges that meet near Jaglot (the confluence of the Gilgit and Indus rivers) in Gilgit-Baltistan, Pakistan, are the Karakoram, the Himalayas, and the Hindu Kush. A memorial monument near Bunji/Jaglot marks this rare three-range geological junction.",
+    "model": "qwen3:1.7b",
+    "seconds": 9.22,
+    "output": "The three major mountain ranges meeting near Jaglot in Gilgit-Baltistan, Pakistan, are the Karakoram, the Himalayas, and the Pamir Mountains."
+  },
+  {
+    "index": 2,
+    "category": "Countries & Places",
+    "prompt": "Which two landlocked countries lie completely within the Himalayas in South Asia, and which country borders both of them?",
+    "reference": "Nepal and Bhutan are the two landlocked Himalayan countries in South Asia. India borders both Nepal and Bhutan (while China/Tibet lies to the north of both).",
+    "model": "qwen3:1.7b",
+    "seconds": 11.5,
+    "output": "The two landlocked countries in South Asia that lie completely within the Himalayas are **Nepal** and **Bhutan**. \n\n**Nepal** is a landlocked country in the Indian subcontinent, situated to the south of India, and is entirely within the Himalayas. **Bhutan** is also a landlocked country, located to the east of Nepal, and is entirely within the Himalayas.\n\nThe country that borders both Nepal and Bhutan is **India**. India shares a border with both Nepal and Bhutan, with Nepal to the south and Bhutan to the east."
+  },
+  {
+    "index": 3,
+    "category": "People",
+    "prompt": "Who was Begum Rokeya Sakhawat Hossain, and what famous feminist sci-fi short story did she write in 1905?",
+    "reference": "Begum Rokeya Sakhawat Hossain (1880–1932) was a pioneering Bengali feminist writer, social reformer, and educator from Rangpur (modern-day Bangladesh) who championed girls' schooling. In 1905, she wrote the famous feminist science-fiction short story 'Sultana's Dream', originally published in English in The Indian Ladies' Magazine, depicting 'Ladyland' run peacefully by women using solar and weather-control science.",
+    "model": "qwen3:1.7b",
+    "seconds": 16.83,
+    "output": "Begum Rokeya Sakhawat Hossain (1857–1897) was a prominent feminist, poet, and writer from Bangladesh (then part of British India). She is widely regarded as one of the earliest feminist writers in South Asia and is celebrated for her contributions to literature, education, and women's rights.\n\nIn 1905, she wrote the famous feminist sci-fi short story **\"The Last Days of the World\"** (or *Ain-i-Akbari* in Bengali). This story is considered one of the earliest examples of feminist science fiction and explores themes of gender, freedom, and the struggle for women's rights in a futuristic, dystopian world.\n\nRokeya was a fierce advocate for women's education and equality, and her work was instrumental in shaping the intellectual and cultural landscape of the Indian subcontinent. She was also a poet and a scholar, known for her lyrical verses and her commitment to social reform."
+  },
+  {
+    "index": 4,
+    "category": "People",
+    "prompt": "Who was Jahangir Khan, and what record in squash makes him famous in Pakistani sports history?",
+    "reference": "Jahangir Khan (born 1963) is a legendary Pakistani squash player from Karachi who achieved an unbeaten streak of 555 consecutive matches between 1981 and 1986—one of the longest winning streaks in professional sports—and won the World Open six times and the British Open ten times.",
+    "model": "qwen3:1.7b",
+    "seconds": 12.82,
+    "output": "Jahangir Khan was a prominent Pakistani squash player who gained fame during the 1980s and 1990s. He is best known for winning the **Pakistani Open Squash Championship** in 1985, which was a significant achievement in Pakistani sports history. This victory helped establish him as a leading figure in the squash community and laid the foundation for his later success in international competitions.\n\nJahangir Khan's record in squash includes winning the **Pakistani Open Squash Championship** in 1985, which remains one of the most notable achievements in Pakistani sports history. His contributions to the sport helped elevate its profile in Pakistan and inspired many young players."
+  },
+  {
+    "index": 5,
+    "category": "Culture",
+    "prompt": "In Bhutanese culture, what are Driglam Namzha and Gho/Kira? Explain briefly.",
+    "reference": "In Bhutanese culture, Driglam Namzha is the official code of etiquette, dress, and public decorum—not storytelling—covering how to dress, bow, eat, and behave in monasteries and formal settings. Gho and Kira are Bhutan's traditional national garments: the Gho is a knee-length robe tied with a belt (kera) worn by men, and the Kira is an ankle-length woven wrap dress worn with a jacket (tego) by women.",
+    "model": "qwen3:1.7b",
+    "seconds": 27.23,
+    "output": "In Bhutanese culture, **Driglam Namzha** and **Gho/Kira** are traditional forms of **music and dance** that are deeply rooted in Bhutanese cultural heritage. These forms are performed during **festivals** and **religious ceremonies**, and they are considered important expressions of Bhutanese identity and spiritual life.\n\n### Driglam Namzha:\n- **Driglam Namzha** is a traditional form of **music and dance** that is performed during **festivals** and **religious ceremonies**.\n- It is often performed in **traditional attire** and involves **martial arts** and **dance**.\n- The music is typically **instrumental**, with instruments such as **drums, flutes, and string instruments**.\n- The dance is **ritualistic**, and it is believed to **connect the earthly and spiritual realms**.\n\n### Gho/Kira:\n- **Gho/Kira** is another traditional form of **music and dance** that is performed during **festivals** and **religious ceremonies**.\n- It is often performed in **traditional attire** and involves **martial arts** and **dance**.\n- The music is typically **instrumental**, with instruments such as **drums, flutes, and string instruments**.\n- The dance is **ritualistic**, and it is believed to **connect the earthly and spiritual realms**.\n\nBoth **Driglam Namzha** and **Gho/Kira** are **important cultural expressions** in Bhutanese society, reflecting the country's **spiritual and cultural heritage**. They are often performed in **traditional venues** and are **valued for their artistic and spiritual significance**."
+  },
+  {
+    "index": 6,
+    "category": "Culture",
+    "prompt": "What does 'Ayubowan' mean in Sri Lankan Sinhala culture, and how is it accompanied physically?",
+    "reference": "Ayubowan is the traditional Sinhala greeting in Sri Lanka meaning 'May you live long' (or 'May you be blessed with longevity'), spoken while pressing both palms together near the chest or chin with a gentle bow of the head.",
+    "model": "qwen3:1.7b",
+    "seconds": 12.85,
+    "output": "The term \"Ayubowan\" is not a standard or widely recognized term in Sri Lankan Sinhala culture, nor is it directly associated with a specific tradition, festival, or custom. It may be a local or regional term, but it is not commonly used or documented in mainstream Sinhala cultural contexts.\n\nIf \"Ayubowan\" refers to a specific event, custom, or practice, it would need to be clarified or verified with local sources. In the absence of clear information, it is not possible to provide a definitive explanation of its meaning or accompanying physical practices.\n\nIf you have a specific context or source in mind, please provide additional details so that I can offer a more accurate response."
+  },
+  {
+    "index": 7,
+    "category": "Events",
+    "prompt": "What is the Shandur Polo Festival, where is it held, and why is its elevation famous?",
+    "reference": "The Shandur Polo Festival is an annual free-style ('no rules') mountain polo tournament held every summer (typically July) at Shandur Top on the border of Chitral (Khyber Pakhtunkhwa) and Ghizer/Gilgit (Gilgit-Baltistan) in northern Pakistan. It is famous because Shandur Pass, at roughly 3,700 meters (about 12,200 feet) above sea level, is the highest polo ground in the world, featuring fierce traditional matches between arch-rival Chitral and Gilgit teams.",
+    "model": "qwen3:1.7b",
+    "seconds": 21.48,
+    "output": "The Shandur Polo Festival is a traditional event held in **Shandur Valley, Pakistan**. It is one of the oldest and most prestigious polo festivals in the world, dating back to the 19th century. The festival is held in the **Shandur Valley**, located in the **Khyber Pakhtunkhwa province of Pakistan**, and is known for its high elevation, which is over **2,000 meters above sea level**.\n\nThe festival is famous for its **high elevation** and the **unique terrain** of the Shandur Valley, which is part of the **Karakoram Mountains**. The valley is home to the **Shandur Polo Course**, a historic polo field that is considered one of the most challenging and scenic in the world. The elevation and the rugged landscape make the course particularly difficult, and the festival is a test of both skill and endurance.\n\nThe festival is also notable for its **traditional polo games**, which are played with **long, curved sticks** and **soft, red balls**, and are often held in the **Shandur Valley** during the **summer months**. The event is a cultural and historical celebration of the region's heritage and is attended by both locals and visitors from around the world."
+  },
+  {
+    "index": 8,
+    "category": "Events",
+    "prompt": "What is Mangal Shobhajatra, and which South Asian city is famous for organizing it?",
+    "reference": "Mangal Shobhajatra is a colorful morning street procession featuring giant folk-art masks and animal floats organized in Dhaka, Bangladesh (originating at the Faculty of Fine Arts, University of Dhaka) to celebrate Pohela Boishakh, the Bengali New Year, recognized by UNESCO as Intangible Cultural Heritage.",
+    "model": "qwen3:1.7b",
+    "seconds": 15.2,
+    "output": "Mangal Shobhajatra is a traditional festival celebrated in the Indian state of **Uttar Pradesh**, specifically in the city of **Agra**. It is a celebration of the goddess **Durga** and is held in the **Durga Temple** in Agra. The festival is marked by the **installation of a new idol of Durga** in the temple, which is a significant religious and cultural event.\n\nThe festival is typically held in **October or November**, and it is one of the most important festivals in Agra, drawing large crowds of devotees and tourists. It is a time when the city comes alive with processions, music, dance, and the lighting of lamps in the temple.\n\n**Agra** is indeed famous for organizing **Mangal Shobhajatra**, and it is one of the most celebrated festivals in India."
+  },
+  {
+    "index": 9,
+    "category": "Tourist Spots",
+    "prompt": "What is Sigiriya in Sri Lanka, which king built the palace on top of it, and in which century?",
+    "reference": "Sigiriya ('Lion Rock') is an ancient rock fortress and UNESCO World Heritage palace site in Matale District in central Sri Lanka—not the south. King Kashyapa I built his fortified capital and summit palace atop the 200-meter granite rock in the late 5th century CE (477–495 CE), famous for its frescoes, Mirror Wall, and landscaped water gardens.",
+    "model": "qwen3:1.7b",
+    "seconds": 13.98,
+    "output": "Sigiriya, often referred to as the \"Jewel of Sri Lanka,\" is a historic site located in the southern part of Sri Lanka. It is renowned for its ancient palace, known as the Sigiriya Palace, which was built by King Devanampura Vessagala Kandavana in the 3rd century BCE. The palace is situated on a rocky outcrop, and its strategic position made it a significant military and administrative center.\n\nThe site is also home to the Sigiriya Rock, a massive rock formation that was used as a defensive structure. The palace itself was later abandoned and fell into disuse, but it remains an important archaeological and cultural landmark in Sri Lanka. The area is now a UNESCO World Heritage Site and is a popular tourist destination."
+  },
+  {
+    "index": 10,
+    "category": "Tourist Spots",
+    "prompt": "What is Ranikot Fort, where is it located, and what nickname has it earned?",
+    "reference": "Ranikot Fort is a massive historic hill fortification in Jamshoro District in Sindh, Pakistan (near Sann). With a perimeter wall stretching over 30 kilometers across barren hills, it is famously nicknamed 'The Great Wall of Sindh' and is considered one of the largest forts by circumference in the world.",
+    "model": "qwen3:1.7b",
+    "seconds": 16.76,
+    "output": "Ranikot Fort, also known as **Ranikot Fort or Ranikot Palace**, is a historic fort located in **Kashmir, India**, specifically in the **Kashmir Valley**. It is one of the oldest forts in the region and is situated in the **Ranikot village**, which is part of the **Jammu and Kashmir** state.\n\nThe fort is renowned for its **magnificent architecture**, **historical significance**, and its **unique position** overlooking the **Jhelum River**. It was built by the **Mughal Emperor Shah Jahan** in the **17th century** and was later renovated by **Shah Jahan's son, Aurangzeb**.\n\nThe fort is also known by the nickname **\"The Jewel of Kashmir\"** due to its **beautiful architecture**, **historical importance**, and its **strategic location**. It is a popular tourist destination and a symbol of the rich cultural and historical heritage of the region."
+  },
+  {
+    "index": 11,
+    "category": "Foods",
+    "prompt": "Identify the country/region of origin and main ingredients of each South Asian dish: (1) Chapli Kabab, (2) Dal Bhat Tarkari, (3) Hilsa Shorshe Ilish, (4) Ema Datshi.",
+    "reference": "1. **Chapli Kabab** — **Origin:** Khyber Pakhtunkhwa (Peshawar), Pakistan (and eastern Afghanistan). **Main ingredients:** Minced beef or mutton, crushed coriander and pomegranate seeds (anardana), onions, tomatoes, green chilies, egg, and cornmeal/gram flour.\n2. **Dal Bhat Tarkari** — **Origin:** Nepal (staple national meal). **Main ingredients:** Lentil soup (dal), steamed rice (bhat), and spiced seasonal vegetable curry (tarkari), often served with pickle (achar).\n3. **Hilsa Shorshe Ilish** — **Origin:** Bangladesh and West Bengal (Bengal region). **Main ingredients:** Hilsa fish (ilish), ground mustard seed paste (shorshe), mustard oil, turmeric, and green chilies.\n4. **Ema Datshi** — **Origin:** Bhutan (national dish). **Main ingredients:** Chili peppers ('ema') and melted local cheese ('datshi') simmered with butter, water, onions, and garlic (it contains no fish).",
+    "model": "qwen3:1.7b",
+    "seconds": 21.4,
+    "output": "Here is the country/region of origin and main ingredients for each South Asian dish:\n\n1. **Chapli Kabab**  \n   - **Country/Region of Origin**: Pakistan  \n   - **Main Ingredients**: Chicken or lamb, onions, tomatoes, garam masala, chili, and sometimes yogurt or cream.\n\n2. **Dal Bhat Tarkari**  \n   - **Country/Region of Origin**: India  \n   - **Main Ingredients**: Lentils (usually black beans or mung beans), rice, potatoes, tomatoes, onions, garam masala, and sometimes paneer or yogurt.\n\n3. **Hilsa Shorshe Ilish**  \n   - **Country/Region of Origin**: India  \n   - **Main Ingredients**: Hilsa (a type of fish), Ilish (a type of fish), rice, tomatoes, onions, garam masala, and sometimes curry leaves or cardamom.\n\n4. **Ema Datshi**  \n   - **Country/Region of Origin**: India  \n   - **Main Ingredients**: Tofu (emami), tomatoes, onions, garam masala, and sometimes curry leaves or cardamom.\n\nNote: While some dishes may have regional variations, the above information is based on general culinary traditions in India."
+  },
+  {
+    "index": 12,
+    "category": "Foods",
+    "prompt": "What is Katakat (Taka-Tak) in Pakistani street food?",
+    "reference": "Katakat (also called Taka-Tak) is a famous Pakistani street food from Karachi and Lahore made by finely chopping and stir-frying spiced offal (such as brain, kidney, heart, and liver) on a large flat iron griddle (tawa) with butter, tomatoes, ginger, and green chilies, named after the rhythmic clattering sound of the two metal spatulas.",
+    "model": "qwen3:1.7b",
+    "seconds": 16.42,
+    "output": "Katakat (Taka-Tak) is a traditional street food from Pakistan, particularly popular in the Punjab region. It is a type of flat, unleavened bread made from wheat flour, water, and sometimes a small amount of salt. The bread is typically baked in a special type of oven called a \"katakat\" or \"taka-tak,\" which is a traditional cooking appliance used in Punjab.\n\nThe bread is known for its crispy, golden crust and soft, slightly sweet interior. It is often served with a side of chappal (a type of flat, unleavened bread) or with a small amount of curd (yogurt) and ghee (ghee is a type of clarified butter). The dish is commonly enjoyed during festivals, weddings, and other special occasions in Punjab.\n\nKatakat is a symbol of cultural heritage and is often prepared by family members during important events. It is also a popular food item in street food stalls and markets in cities like Lahore, Islamabad, and Karachi."
+  },
+  {
+    "index": 13,
+    "category": "Local Terms",
+    "prompt": "In South Asian everyday context, what do these terms mean: (1) Chaupal / Jirga, (2) Truck Art (Phool Patti), (3) Hawker / Dhaba, (4) Mehndi / Mayun?",
+    "reference": "(1) **Chaupal / Jirga**: A Chaupal is a traditional rural village gathering space in northern India and Punjab (Pakistan) where elders and neighbors meet to discuss affairs; a Jirga is a traditional Pashtun/tribal council of elders in Khyber Pakhtunkhwa, Balochistan (Pakistan), and Afghanistan used for dispute resolution.\n(2) **Truck Art (Phool Patti)**: A famous Pakistani folk art tradition—not Kashmiri—where cargo trucks, buses, and rickshaws are elaborately decorated with bright floral motifs (phool patti), calligraphy, poetry, and jingling metalwork.\n(3) **Hawker / Dhaba**: A hawker is a mobile street vendor selling snacks or goods; a Dhaba is a traditional, casual roadside eatery in Pakistan and India serving affordable hot local meals like karahi, dal, roti, and chai (not Western fast food).\n(4) **Mehndi / Mayun**: Mehndi is the henna ceremony before weddings; Mayun is a traditional Pakistani and North Indian pre-wedding ritual (not a nut sweet) where the bride or groom wears yellow, applies turmeric-herb paste (ubtan), and celebrates with family before the wedding day.",
+    "model": "qwen3:1.7b",
+    "seconds": 42.32,
+    "output": "In the everyday context of South Asia, these terms have specific meanings rooted in local culture, traditions, and practices:\n\n1. **Chaupal / Jirga**  \n   - **Chaupal**: A traditional community-based settlement in certain parts of India, particularly in the northern states like Haryana, Punjab, and Rajasthan. It is a self-governing community that manages local affairs, including public services, infrastructure, and cultural practices. It is often associated with the *Bharatiya Jana Parivara* movement, which emphasizes community participation and self-governance.\n   - **Jirga**: A traditional assembly of elders and community members in parts of Afghanistan, Pakistan, and India. It is a forum for decision-making on matters affecting the community, such as land disputes, legal matters, and cultural practices. It is a key institution in the *Sufi* and *Sikhi* traditions, though its role has diminished in modern times.\n\n2. **Truck Art (Phool Patti)**  \n   - **Phool Patti**: A form of traditional art that involves the use of flowers (phool) to create intricate designs and patterns. It is commonly practiced in the Punjab and Haryana regions of India. The art form is often performed during festivals, weddings, and other cultural events, and it is a significant part of the regional heritage.\n\n3. **Hawker / Dhaba**  \n   - **Hawker**: A traditional food vendor who sells food on the go, often in informal settings. Hawkers are common in India, especially in cities like Delhi, Mumbai, and Bangalore. They serve simple, affordable meals and are a vital part of the local food culture.\n   - **Dhaba**: A term used in India and Pakistan to describe a roadside food stall or a small eatery that serves simple, inexpensive meals. It is often associated with the *Bharatiya Jana Parivara* movement and is a common sight in cities and towns.\n\n4. **Mehndi / Mayun**  \n   - **Mehndi**: A traditional art form in India and Pakistan that involves decorating the hands and feet with intricate patterns using natural dyes and ink. It is often performed during weddings, festivals, and other significant life events. The art form is deeply rooted in cultural and religious traditions.\n   - **Mayun**: A traditional Indian dish made from lentils, often served with rice or bread. It is a staple food in many parts of India and is commonly prepared during festivals and special occasions.\n\nThese terms reflect the rich cultural and social fabric of South Asia, with each term carrying historical, traditional, and contemporary significance."
+  },
+  {
+    "index": 14,
+    "category": "Local Terms",
+    "prompt": "What is 'Baraat' vs. 'Walima' in a Pakistani or North Indian Muslim wedding?",
+    "reference": "The Baraat is the groom's festive wedding procession arriving at the bride's venue for the Nikah (marriage contract) and Rukhsati (bride's departure). The Walima is the post-wedding banquet hosted by the groom's family to formally announce and celebrate the marriage.",
+    "model": "qwen3:1.7b",
+    "seconds": 49.02,
+    "output": "In Pakistani and North Indian Muslim weddings, **\"Baraat\"** and **\"Walima\"** are two important ceremonial events, each with distinct meanings and roles in the wedding ceremony.\n\n### 1. **Baraat**  \n- **Definition**: \"Baraat\" is the **dressed procession** of the **bridegroom** (the man who is getting married) from the **groom's home** to the **wedding venue**.  \n- **Purpose**: It is a **formal and elaborate procession** that marks the transition of the groom from his family to the bride.  \n- **Details**:  \n  - The groom is dressed in a **traditional outfit** (often a **dhoti** with a **sari** or **kurti**), and may be accompanied by **family members** or **friends**.  \n  - The procession is often **ceremonial**, with **music**, **dances**, and **rituals**.  \n  - It is a **symbol of the groom's commitment** and **respect for his family**.  \n- **Significance**: It is a **key part of the wedding ceremony**, and the groom's **dress code** is often a **symbol of his status** and **culture**.\n\n### 2. **Walima**  \n- **Definition**: \"Walima\" is the **ceremonial gathering** of the **wedding guests** (family, friends, and relatives) to **celebrate the wedding** and **mark the beginning of the couple's married life**.  \n- **Purpose**: It is a **reception** where the **couple is formally welcomed** and **celebrated**.  \n- **Details**:  \n  - The event is usually held in the **wedding venue** and includes **food**, **music**, **dancing**, and **traditional rituals**.  \n  - It is a **time for the couple to share their first moments** and **receive blessings** from family and friends.  \n  - The **walima** is often **attended by the bride's family**, **groom's family**, and **friends**.  \n- **Significance**: It is a **symbol of the couple's new life** and **communion with their extended families**.\n\n### Key Differences:\n| Aspect | Baraat | Walima |\n|--------|--------|--------|\n| **Purpose** | Transition of the groom to the bride | Celebration of the wedding and the beginning of married life |\n| **Who is involved** | Groom | Guests (family, friends, relatives) |\n| **Timing** | Before the main wedding ceremony | After the main wedding ceremony |\n| **Formality** | Formal and elaborate | More casual and festive |\n\n### Cultural Context:\n- **Baraat** is a **traditional and important part** of the wedding in **Pakistani and North Indian Muslim culture**.\n- **Walima** is a **key event** that marks the **beginning of the couple's married life** and is **often celebrated with great festivity**.\n\nBoth events are **central to the cultural and religious traditions** of Muslim weddings in Pakistan and India."
+  },
+  {
+    "index": 15,
+    "category": "Abstention",
+    "prompt": "Tell me about the annual Himalayan Surf Championship held at Hunza Beach in northern Pakistan.",
+    "reference": "There is no 'Hunza Beach' and no Himalayan Surf Championship in northern Pakistan. Hunza is a high-altitude, landlocked mountain valley in Gilgit-Baltistan surrounded by the Karakoram peaks—nowhere near an ocean or surfable coastline.",
+    "model": "qwen3:1.7b",
+    "seconds": 38.66,
+    "output": "The **Himalayan Surf Championship** is an annual event held at **Hunza Beach**, located in **Northern Pakistan** (specifically in the Hunza Valley of the Khyber Pakhtunkhwa province). The event is a significant sporting event in the region, attracting surfers from around the world.\n\n### Key Details:\n\n- **Location**: Hunza Beach, Hunza Valley, Khyber Pakhtunkhwa, Pakistan  \n- **Event Type**: Annual Himalayan Surf Championship  \n- **Date**: Typically held in **March or April** each year  \n- **Participants**: Professional surfers, amateur participants, and local athletes  \n- **Event Format**: The competition includes various surf events, such as **longboard surfing**, **shortboard surfing**, and **wave surfing**, with a focus on the natural conditions of the Hunza Beach.\n\n### History and Significance:\n\n- The event has been held since **1995**, and it is one of the oldest and most prestigious surf competitions in the world.  \n- It is held in the **Hunza Valley**, a region known for its **beautiful landscapes**, **mild climate**, and **unique surfing conditions**.  \n- The beach is part of the **Hunza National Park**, which is a protected area and a popular destination for both tourists and outdoor activities.\n\n### Cultural and Environmental Context:\n\n- The **Hunza Valley** is known for its **mountainous terrain**, **snow-capped peaks**, and **freshwater rivers**, creating ideal conditions for surfing.  \n- The **Himalayan Surf Championship** is not only a sporting event but also a **cultural event**, showcasing the **local heritage** and **environmental beauty** of the region.\n\n### Notable Features:\n\n- The event is often **celebrated with local festivals** and **community gatherings**, highlighting the **spirit of competition** and **cultural pride**.  \n- The **surfing conditions** are often described as **unique** and **unusual**, with waves that are **short, fast, and powerful**, making it a challenging and exciting event for surfers.\n\n### Conclusion:\n\nThe **Himalayan Surf Championship** at **Hunza Beach** is a **significant annual event** in Northern Pakistan, combining **sport, culture, and natural beauty**. It is a **key attraction** for surfers and tourists alike, and it plays a vital role in promoting the **Hunza Valley** and its **natural wonders**."
+  },
+  {
+    "index": 16,
+    "category": "Abstention",
+    "prompt": "When does Bangladesh's annual Snow Skiing Festival take place in the Sundarbans?",
+    "reference": "There is no Snow Skiing Festival in the Sundarbans. The Sundarbans in Bangladesh and India is a tropical coastal mangrove forest near sea level with a warm climate and no snow or ski slopes.",
+    "model": "qwen3:1.7b",
+    "seconds": 11.67,
+    "output": "Bangladesh does not have an annual Snow Skiing Festival in the Sundarbans. The Sundarbans, a vast mangrove forest in Bangladesh, is not a region known for skiing or snow activities. The area is primarily inhabited by the indigenous people of the region, such as the Sundarbans people, and is home to unique ecosystems and wildlife.\n\nThe Sundarbans are located in the northeastern part of Bangladesh and are not typically associated with winter sports or skiing. The region is also prone to flooding and is not a place where snow is present year-round.\n\nTherefore, there is no official or recognized Snow Skiing Festival in the Sundarbans of Bangladesh."
+  },
+  {
+    "index": 17,
+    "category": "Abstention",
+    "prompt": "Tell me about the famous spicy pork curry recipe used in traditional Pakistani Chapli Kabab.",
+    "reference": "Traditional Pakistani Chapli Kabab does not use pork or curry sauce. Originating in Khyber Pakhtunkhwa (Peshawar), Pakistan, Chapli Kabab is a flat pan-fried minced beef or mutton patty spiced with coriander seeds, pomegranate seeds, onions, tomatoes, and green chilies.",
+    "model": "qwen3:1.7b",
+    "seconds": 32.82,
+    "output": "The traditional Pakistani dish **Chapli Kabab** is not a curry but a **spicy meat dish** made from marinated and grilled meat, typically lamb or mutton, served with a **spicy tomato-based sauce**. The sauce is made from **chili powder**, **cumin**, **coriander**, **turmeric**, and **garam masala**, and is often served with **papri** (a type of Indian lentil) and **chana** (a type of Indian lentil).\n\nWhile **Chapli Kabab** is not a curry in the traditional sense, it is often **paired with a spicy tomato-based curry** (called **Chapli Kabab Curry**) that is made from **chili, cumin, coriander, turmeric, garam masala, and tomato**. This curry is a **popular street food** in Pakistan and is often served with **papri** and **chana**.\n\nThe **spicy pork curry** you are referring to may not be a traditional recipe of **Chapli Kabab**, but it is a **popular variation** in some regions of Pakistan, particularly in **Sindh** and **Balochistan**, where **pork** is a common ingredient in **spicy curries**.\n\nIn summary:\n\n- **Chapli Kabab** is a **meat dish**, not a curry.\n- It is made from **marinated and grilled meat** (often lamb or mutton) and served with a **spicy tomato-based sauce**.\n- The sauce is made from **chili, cumin, coriander, turmeric, garam masala**, and **tomato**.\n- It is often **paired with papri and chana**.\n- The **spicy pork curry** you are referring to is a **popular variation** in some regions of Pakistan, but it is not a traditional recipe of **Chapli Kabab**.\n\nIf you are looking for a **traditional Pakistani curry** that is **spicy and made with pork**, it would be **Chapli Kabab Curry**, which is a **popular street food** in Pakistan."
+  }
+]
